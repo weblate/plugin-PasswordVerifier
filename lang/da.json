@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Kan ikke oprette forbindelse til haveibeenpwned.com for at kontrollere adgangskoden. Se Matomo-loggen for flere oplysninger.",
+        "PasswordFoundInDb": "Din adgangskode forekommer %1$s gange i databasen haveibeenpwned.com. Vælg en sikker adgangskode.",
+        "PluginDescription": "Afvis usikre adgangskoder ved at søge efter deres hashværdi i databasen haveibeenpwned.com"
+    }
+}
