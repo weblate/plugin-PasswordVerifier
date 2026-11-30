@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "تعذّر الوصول إلى haveibeenpwned.com للتحقق من كلمة المرور. يُرجى مراجعة سجل Matomo لمزيد من المعلومات.",
+        "PasswordFoundInDb": "تظهر كلمة مرورك %1$s مرة في قاعدة بيانات haveibeenpwned.com. يُرجى اختيار كلمة مرور آمنة.",
+        "PluginDescription": "رفض كلمات المرور غير الآمنة بالبحث عن قيم تجزئتها في قاعدة بيانات haveibeenpwned.com"
+    }
+}
