@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "לא ניתן לגשת ל-haveibeenpwned.com כדי לאמת את הסיסמה. מידע נוסף נמצא ביומן Matomo.",
+        "PasswordFoundInDb": "הסיסמה שלכם מופיעה %1$s פעמים במסד הנתונים של haveibeenpwned.com. יש לבחור סיסמה מאובטחת.",
+        "PluginDescription": "דחיית סיסמאות לא מאובטחות באמצעות חיפוש הגיבוב שלהן במסד הנתונים של haveibeenpwned.com"
+    }
+}
