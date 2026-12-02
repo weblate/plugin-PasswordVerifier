@@ -1,6 +1,7 @@
 {
     "PasswordVerifier": {
-        "CantReachAPI": "비밀번호를 확인하기 위해 haveibeenpwned.com에 연결할 수 없습니다. 자세한 내용은 Matomo 로그를 확인하십시오",
-        "PasswordFoundInDb": "사용자의 비밀번호는 haveibeenpwned.com 데이터베이스에서 %1$s번 발생합니다. 안전한 비밀번호를 선택하십시오"
+        "CantReachAPI": "비밀번호를 확인하기 위해 haveibeenpwned.com에 연결할 수 없습니다. 자세한 내용은 Matomo 로그를 확인하세요.",
+        "PasswordFoundInDb": "비밀번호가 haveibeenpwned.com 데이터베이스에서 %1$s건 발견되었습니다. 안전한 비밀번호를 선택하세요.",
+        "PluginDescription": "haveibeenpwned.com 데이터베이스에서 비밀번호의 해시를 검색하여 안전하지 않은 비밀번호를 거부합니다"
     }
 }
