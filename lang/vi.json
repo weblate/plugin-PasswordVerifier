@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Không thể kết nối với haveibeenpwned.com để xác minh mật khẩu. Vui lòng kiểm tra nhật ký Matomo để biết thêm thông tin.",
+        "PasswordFoundInDb": "Mật khẩu của bạn xuất hiện %1$s lần trong cơ sở dữ liệu haveibeenpwned.com. Vui lòng chọn mật khẩu an toàn.",
+        "PluginDescription": "Từ chối mật khẩu không an toàn bằng cách tìm giá trị băm của chúng trong cơ sở dữ liệu haveibeenpwned.com"
+    }
+}
