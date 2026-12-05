@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "ไม่สามารถเชื่อมต่อกับ haveibeenpwned.com เพื่อตรวจสอบรหัสผ่านได้ โปรดดูข้อมูลเพิ่มเติมในบันทึก Matomo",
+        "PasswordFoundInDb": "พบรหัสผ่านของคุณ %1$s ครั้งในฐานข้อมูล haveibeenpwned.com โปรดเลือกรหัสผ่านที่ปลอดภัย",
+        "PluginDescription": "ปฏิเสธรหัสผ่านที่ไม่ปลอดภัยโดยค้นหาค่าแฮชในฐานข้อมูล haveibeenpwned.com"
+    }
+}
