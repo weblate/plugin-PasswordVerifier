@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Salasõna kontrollimiseks ei õnnestu saada ühendust saidiga haveibeenpwned.com. Lisateavet leiad Matomo logist.",
+        "PasswordFoundInDb": "Sinu salasõna esineb haveibeenpwned.com-i andmebaasis %1$s korda. Vali turvaline salasõna.",
+        "PluginDescription": "Lükka ebaturvalised salasõnad tagasi, otsides nende räsi haveibeenpwned.com-i andmebaasist"
+    }
+}
