@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "A haveibeenpwned.com nem érhető el a jelszó ellenőrzéséhez. További információért nézze meg a Matomo naplóját.",
+        "PasswordFoundInDb": "A jelszava %1$s alkalommal szerepel a haveibeenpwned.com adatbázisában. Válasszon biztonságos jelszót.",
+        "PluginDescription": "Elutasítja a nem biztonságos jelszavakat a hash-ük haveibeenpwned.com adatbázisában történő keresésével"
+    }
+}
