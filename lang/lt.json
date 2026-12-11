@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Nepavyksta pasiekti haveibeenpwned.com ir patikrinti slaptažodžio. Daugiau informacijos ieškokite Matomo žurnale.",
+        "PasswordFoundInDb": "Jūsų slaptažodis aptiktas haveibeenpwned.com duomenų bazėje (pasikartojimų skaičius: %1$s). Pasirinkite saugų slaptažodį.",
+        "PluginDescription": "Atmesti nesaugius slaptažodžius ieškant jų maišos reikšmių haveibeenpwned.com duomenų bazėje"
+    }
+}
