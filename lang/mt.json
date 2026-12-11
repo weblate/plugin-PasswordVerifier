@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Ma jistax jintlaħaq haveibeenpwned.com biex tiġi vverifikata l-password. Jekk jogħġbok iċċekkja r-reġistru ta' Matomo għal aktar informazzjoni.",
+        "PasswordFoundInDb": "In-numru ta' drabi li l-password tiegħek tidher fid-database ta' haveibeenpwned.com huwa %1$s. Jekk jogħġbok agħżel password sigura.",
+        "PluginDescription": "Irrifjuta passwords mhux siguri billi tfittex il-hash tagħhom fid-database ta' haveibeenpwned.com"
+    }
+}
