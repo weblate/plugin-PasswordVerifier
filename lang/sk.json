@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Nepodarilo sa pripojiť k haveibeenpwned.com na overenie hesla. Ďalšie informácie nájdete v denníku Matomo.",
+        "PasswordFoundInDb": "Počet výskytov vášho hesla v databáze haveibeenpwned.com: %1$s. Vyberte si bezpečné heslo.",
+        "PluginDescription": "Odmieta nezabezpečené heslá vyhľadaním ich hashu v databáze haveibeenpwned.com"
+    }
+}
