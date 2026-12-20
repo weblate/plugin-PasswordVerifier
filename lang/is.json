@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Ekki næst í haveibeenpwned.com til að staðfesta lykilorðið. Skoðaðu annál Matomo til að fá frekari upplýsingar.",
+        "PasswordFoundInDb": "Lykilorðið þitt kemur fyrir %1$s sinnum í gagnagrunni haveibeenpwned.com. Veldu öruggt lykilorð.",
+        "PluginDescription": "Hafna óöruggum lykilorðum með því að leita að tætigildi þeirra í gagnagrunni haveibeenpwned.com"
+    }
+}
