@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "برای بررسی گذرواژه، دسترسی به haveibeenpwned.com ممکن نیست. لطفاً برای اطلاعات بیشتر، لاگ Matomo را بررسی کنید.",
+        "PasswordFoundInDb": "گذرواژهٔ شما %1$s بار در پایگاه دادهٔ haveibeenpwned.com وجود دارد. لطفاً گذرواژه‌ای امن انتخاب کنید.",
+        "PluginDescription": "با جست‌وجوی هش گذرواژه‌ها در پایگاه دادهٔ haveibeenpwned.com، گذرواژه‌های ناامن را رد می‌کند"
+    }
+}
