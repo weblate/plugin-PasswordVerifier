@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Za preverjanje gesla ni mogoče doseči haveibeenpwned.com. Več informacij najdete v dnevniku Matomo.",
+        "PasswordFoundInDb": "Število pojavitev vašega gesla v podatkovni zbirki haveibeenpwned.com: %1$s. Izberite varno geslo.",
+        "PluginDescription": "Zavrne nevarna gesla z iskanjem njihovih zgoščenih vrednosti v podatkovni zbirki haveibeenpwned.com"
+    }
+}
