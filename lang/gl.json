@@ -1,1 +1,7 @@
-{}
+{
+    "PasswordVerifier": {
+        "CantReachAPI": "Non se pode conectar con haveibeenpwned.com para verificar o contrasinal. Consulte o rexistro de Matomo para obter máis información.",
+        "PasswordFoundInDb": "O seu contrasinal aparece %1$s veces na base de datos de haveibeenpwned.com. Escolla un contrasinal seguro.",
+        "PluginDescription": "Rexeita os contrasinais inseguros buscando o seu hash na base de datos de haveibeenpwned.com"
+    }
+}
